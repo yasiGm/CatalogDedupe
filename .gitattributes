@@ -1,0 +1,4 @@
+* text=auto
+*.sql text eol=lf
+*.cs text eol=lf
+*.csv text eol=lf
